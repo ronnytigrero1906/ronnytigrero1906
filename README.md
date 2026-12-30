@@ -1,5 +1,5 @@
 # Hola, soy Ronny 👋
-Desarrollador Full Stack con enfoque DevOps · Guayaquil, Ecuador
+Backend Engineer | Cloud Infrastructure & DevOps · Guayaquil, Ecuador
 
 ### 🔧 Proyecto destacado
 **[biflowgo](https://github.com/biflowgo)**: laboratorio DevOps con Terraform,
