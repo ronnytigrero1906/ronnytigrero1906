@@ -6,4 +6,4 @@ Desarrollador Full Stack con enfoque DevOps · Guayaquil, Ecuador
 Kubernetes (DOKS), Kustomize y despliegue continuo en DigitalOcean.
 
 ### 🛠️ Tecnologías
-Docker · Kubernetes · Terraform · Ansible · GitHub Actions · Jenkins · Azure · Node.js · TypeScript
+Docker · Kubernetes · Terraform · Ansible · GitHub Actions · Digital Ocean · NestJS · TypeScript
